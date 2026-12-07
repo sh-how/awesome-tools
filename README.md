@@ -6,14 +6,14 @@ A collection of small, practical tools I have built. Each tool lives in its own 
 
 | Tool | What it does | Built with |
 | --- | --- | --- |
-| [PDF Merger](https://github.com/sh-how/pdf-merger) | Combine PDFs into one file from a drag-and-drop terminal app | Python, Textual |
+| [Anything PDF](https://github.com/sh-how/anything-pdf) | Merge PDFs and images into one PDF, or convert each image to its own PDF, from a drag-and-drop terminal app | Python, Textual |
 | [logsift](https://github.com/sh-how/logsift) | Search and filter many CSV, TSV and Excel log files at once from a drag-and-drop terminal app | Python, Textual |
 
-### [PDF Merger](https://github.com/sh-how/pdf-merger)
+### [Anything PDF](https://github.com/sh-how/anything-pdf)
 
-Drag PDFs into the terminal window, put them in order, press Enter.
+Drag PDFs and images into the terminal window, then press Enter to merge them into one PDF, or `i` to give each image a PDF of its own.
 
-[![PDF Merger showing four PDFs ready to merge](https://raw.githubusercontent.com/sh-how/pdf-merger/main/screenshots/2-list.png)](https://github.com/sh-how/pdf-merger)
+[![Anything PDF showing three PDFs and a photo ready to merge](https://raw.githubusercontent.com/sh-how/anything-pdf/main/screenshots/2-list.png)](https://github.com/sh-how/anything-pdf)
 
 ### [logsift](https://github.com/sh-how/logsift)
 
